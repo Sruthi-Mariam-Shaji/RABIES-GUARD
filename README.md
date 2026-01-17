@@ -14,3 +14,9 @@ https://sites.google.com/view/rabies-guard/home
 - Simple and user-friendly interface
 - Accessible on mobile and desktop devices
 
+## Contributors
+- Ayisha Siyavudeen
+- Nesna Suhra Najeeth
+- Alakananda D
+- Sruthi Mariam Shaji
+
